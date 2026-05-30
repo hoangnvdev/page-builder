@@ -2,6 +2,7 @@
   "name": "@page-builder/templates",
   "version": "1.0.0",
   "description": "Page builder template library",
+  "type": "module",
   "main": "./src/index.js",
   "module": "./src/index.js",
   "types": "./dist/index.d.ts",
@@ -13,7 +14,8 @@
     "./styles": {
       "development": "./src/styles.js",
       "default": "./dist/templates.css"
-    }
+    },
+    "./configs": "./src/configs/index.js"
   },
   "files": [
     "dist"

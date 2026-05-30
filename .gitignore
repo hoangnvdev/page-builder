@@ -35,3 +35,6 @@ yarn-error.log*
 storybook-static/
 
 STAR_METHOD.md
+
+# SQLite database
+packages/server/data/*.db

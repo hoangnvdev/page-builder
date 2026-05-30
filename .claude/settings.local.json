@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install *)",
+      "Bash(pnpm approve-builds *)",
+      "Bash(pnpm rebuild *)",
+      "Bash(node -e \"import\\('@page-builder/server/../packages/server/node_modules/better-sqlite3/lib/index.js'\\).then\\(\\(\\) => console.log\\('ok'\\)\\).catch\\(e => console.log\\(e.message\\)\\)\")",
+      "Bash(node --input-type=module -e \"import db from 'better-sqlite3'; console.log\\('ok'\\)\")",
+      "Bash(node --input-type=module -e \"import Database from 'better-sqlite3'; console.log\\('better-sqlite3 ok'\\);\")",
+      "Bash(timeout 8 node src/index.js)",
+      "Bash(pnpm --filter @page-builder/server rebuild better-sqlite3)"
+    ]
+  }
+}
